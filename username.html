@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkFlow | Create Username</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Left Side: Form Section -->
+        <div class="left-panel">
+            <header>
+                <div class="logo">LinkFlow<span class="logo-icon">✶</span></div>
+            </header>
+            
+            <main>
+                <h1>Welcome to LinkFlow!</h1>
+                <p class="subtitle">Choose your LinkFlow username. You can always change it later.</p>
+
+                <form id="username-form" onsubmit="return false;">
+                    <div class="input-group username-group">
+                        <div class="prefix">linkflow.io/</div>
+                        <input type="text" id="username" name="username" placeholder="username" required autocomplete="username">
+                    </div>
+
+                    <p class="terms">
+                        By continuing, you agree to receive offers, news and updates from LinkFlow.
+                    </p>
+
+                    <button type="submit" id="continue-btn" disabled>Continue</button>
+                </form>
+
+            </main>
+        </div>
+
+        <!-- Right Side: Hero Image -->
+        <div class="right-panel">
+            <div class="hero-image-container">
+               <!-- Background image set via CSS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="username.js"></script>
+</body>
+</html>

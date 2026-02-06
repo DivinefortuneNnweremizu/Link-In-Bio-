@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkFlow | Looking Good!</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body class="success-page">
+    <nav class="onboarding-nav">
+        <div style="min-width: 60px;"></div>
+        <div class="progress-container">
+            <div class="progress-bar" style="width: 100%;"></div>
+        </div>
+        <div style="min-width: 60px;"></div>
+    </nav>
+
+    <header class="success-header">
+        <h1>Looking good!</h1>
+        <p>Your LinkFlow is off to a great start.<br>Continue building to make it even better.</p>
+    </header>
+
+    <main class="preview-container">
+        <div class="phone-mockup">
+            <div class="profile-img"></div>
+            <div id="preview-name" class="display-name">Username</div>
+            <div id="preview-bio" class="bio">Enter your bio to see it here.</div>
+            
+            <div id="preview-icons" class="icons-list">
+                <!-- Icons will be injected here -->
+            </div>
+
+            <button class="join-btn">Join <span id="join-name">username</span> on LinkFlow</button>
+            <div style="margin-top: 20px; font-size: 8px; color: #666; font-weight: 700;">Report • Privacy</div>
+        </div>
+    </main>
+
+    <footer class="success-footer">
+        <button id="final-continue" class="btn-continue-success">Continue building this LinkFlow</button>
+    </footer>
+
+    <script src="success.js"></script>
+</body>
+</html>

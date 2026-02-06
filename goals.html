@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkFlow | Select Goal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="centered-layout">
+    <nav class="onboarding-nav">
+        <a href="username.html" class="back-btn">Back</a>
+        <div class="progress-container">
+             <div class="progress-fill" style="width: 30%;"></div>
+        </div>
+        <a href="themes.html" class="skip-btn">Skip</a>
+    </nav>
+
+    <div class="goals-wrapper">
+        <div class="center-panel">
+            <!-- Logo is small and centered -->
+            <!-- <div class="logo-small">LinkFlow✶</div> --> 
+            <!-- (Optional: logo might be omitted or small in wizard flows, but keeping it contextually) -->
+            
+            <main>
+                <h1>Which best describes your goal for using LinkFlow?</h1>
+                <p class="subtitle">This helps us personalize your experience.</p>
+
+                <div class="goal-options">
+                    <div class="goal-card" data-value="creator">
+                        <div class="goal-text">
+                            <h3>Creator</h3>
+                            <p>Build my following and explore ways to monetize my audience.</p>
+                        </div>
+                        <div class="goal-icon icon-creator"></div>
+                    </div>
+
+                    <div class="goal-card" data-value="business">
+                        <div class="goal-text">
+                            <h3>Business</h3>
+                            <p>Grow my business and reach more customers.</p>
+                        </div>
+                        <div class="goal-icon icon-business"></div>
+                    </div>
+
+                    <div class="goal-card" data-value="personal">
+                        <div class="goal-text">
+                            <h3>Personal</h3>
+                            <p>Share links with my friends and acquaintances.</p>
+                        </div>
+                        <div class="goal-icon icon-personal"></div>
+                    </div>
+                </div>
+
+                <div class="spacer" style="height: 20px;"></div>
+
+                <button type="submit" id="continue-btn" disabled>Continue</button>
+            </main>
+        </div>
+    </div>
+
+    <script src="goals.js"></script>
+</body>
+</html>

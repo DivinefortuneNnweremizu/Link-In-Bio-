@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkFlow | Finding Your Content</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body class="loading-page">
+    <nav class="onboarding-nav">
+        <div style="min-width: 60px;"></div>
+        <div class="progress-container">
+            <div class="progress-bar" style="width: 100%;"></div>
+        </div>
+        <div style="min-width: 60px;"></div>
+    </nav>
+
+    <main class="loading-content">
+        <div class="loading-status">
+            <div class="spinner"></div>
+            <span id="loading-text">Finding your content...</span>
+        </div>
+
+        <div class="collage-container">
+            <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&q=80&w=400" class="collage-img img-center" alt="Main Portrait">
+            <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&q=80&w=300" class="collage-img img-top-right" alt="Book">
+            <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&q=80&w=200" class="collage-img img-bottom-left" alt="Dog">
+            <img src="https://images.unsplash.com/photo-1492633423870-43d1cd2775eb?auto=format&fit=crop&q=80&w=250" class="collage-img img-mid-left" alt="Artist">
+            <img src="https://images.unsplash.com/photo-1554080353-a576cf803bda?auto=format&fit=crop&q=80&w=150" class="collage-img img-small-right" alt="Camera">
+        </div>
+    </main>
+
+    <footer class="loading-footer">
+        <button id="loading-continue" class="btn-continue-loading" disabled>Continue</button>
+    </footer>
+
+    <script src="loading.js"></script>
+</body>
+</html>

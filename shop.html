@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | LinkFlow</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+    <style>
+        /* Shop Page Specific Styles */
+        body.shop-page {
+            background: #f7f7f5;
+            height: auto;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        .shop-content {
+            width: 100%;
+            max-width: 600px;
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+        }
+
+        /* Profile Section */
+        .creator-profile {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .creator-avatar {
+            width: 96px;
+            height: 96px;
+            border-radius: 50%;
+            background: #dcdcd3;
+            margin-bottom: 16px;
+            overflow: hidden;
+            border: 4px solid #fff;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        .creator-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .creator-name {
+            font-size: 24px;
+            font-weight: 800;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            width: 100%;
+            word-break: break-all;
+            overflow-wrap: break-word;
+            text-align: center;
+        }
+
+        .verification-badge {
+            color: #5046FA;
+            font-size: 20px;
+        }
+
+        .creator-bio {
+            font-size: 15px;
+            color: #666;
+            max-width: 400px;
+            margin-bottom: 16px;
+            line-height: 1.5;
+        }
+
+        .social-proof {
+            display: flex;
+            gap: 16px;
+            font-size: 14px;
+            font-weight: 600;
+            color: #000;
+        }
+
+        .proof-item span {
+            color: #888;
+            font-weight: 500;
+            margin-left: 4px;
+        }
+
+        .creator-email {
+            font-size: 13px;
+            color: #5046FA;
+            margin-bottom: 24px;
+            font-weight: 600;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            opacity: 0.8;
+            transition: 0.2s;
+            word-break: break-all;
+            max-width: 100%;
+        }
+
+        .creator-email:hover {
+            opacity: 1;
+            text-decoration: underline;
+        }
+
+        /* Sections */
+        .section-container {
+            width: 100%;
+        }
+
+        .section-title {
+            font-size: 14px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 16px;
+            color: #333;
+        }
+
+        /* Links List */
+        .links-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .link-button {
+            background: #fff;
+            padding: 16px 24px;
+            border-radius: 50px;
+            text-align: center;
+            font-weight: 700;
+            color: #000;
+            text-decoration: none;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+            border: 1px solid #fff;
+            transition: 0.2s;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .link-button:hover {
+            background: #000;
+            color: #fff;
+            border-color: #000;
+        }
+
+        .link-button img {
+            width: 24px;
+            height: 24px;
+            position: absolute;
+            left: 20px;
+        }
+
+        /* Products Grid */
+        .products-section-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+        }
+
+        /* Footer */
+        .shop-footer {
+            margin-top: 40px;
+            padding-top: 32px;
+            border-top: 1px solid #e0e0e0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 16px;
+            width: 100%;
+        }
+
+        .footer-nav {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .footer-nav a {
+            font-size: 11px;
+            color: #888;
+            text-decoration: none;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        .footer-nav a:hover {
+            color: #000;
+        }
+
+        .contact-cta {
+            background: #000;
+            color: #fff;
+            padding: 12px 32px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 14px;
+            text-decoration: none;
+            transition: 0.2s;
+        }
+
+        .contact-cta:hover {
+            background: #222;
+            transform: scale(1.05);
+        }
+
+        .linkflow-branding {
+            margin-top: 32px;
+            font-size: 12px;
+            color: #aaa;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        @media (max-width: 480px) {
+            .products-section-grid {
+                grid-template-columns: 1fr;
+            }
+            .creator-name {
+                font-size: 18px;
+            }
+            .featured-card {
+                flex-direction: column;
+                padding: 16px;
+                border-radius: 24px;
+            }
+            .featured-img {
+                width: 100%;
+                height: auto;
+                aspect-ratio: 1;
+            }
+            .featured-info {
+                height: auto;
+                margin-top: 16px;
+            }
+            .featured-badge {
+                position: static;
+                margin-bottom: 12px;
+            }
+        }
+    </style>
+</head>
+<body class="shop-page">
+    <div class="shop-content">
+        <!-- CREATOR PROFILE -->
+        <header class="creator-profile" id="creatorProfile">
+            <div class="creator-avatar">
+                <span class="material-symbols-outlined" style="font-size: 60px; color: #fff;">person</span>
+            </div>
+            <h1 class="creator-name" id="creatorName">
+                Loading... <span class="material-symbols-outlined verification-badge">verified</span>
+            </h1>
+            <p class="creator-bio" id="creatorBio">
+                Sharing my favorite digital and physical finds!
+            </p>
+            <div class="social-proof">
+                <div class="proof-item" id="followerCount">12.4k <span>followers</span></div>
+                <div class="proof-item">500+ <span>sales</span></div>
+            </div>
+            <a href="mailto:creator@example.com" class="creator-email" id="creatorEmail">
+                <span class="material-symbols-outlined" style="font-size: 14px;">mail</span>
+                creator@example.com
+            </a>
+        </header>
+
+        <!-- FEATURED SECTION (Optional) -->
+        <section class="section-container" id="featuredSection" style="display: none;">
+            <h2 class="section-title">Featured</h2>
+            <div class="featured-card" id="featuredLink">
+                <img src="" alt="Featured Product" class="featured-img" id="featuredImg">
+                <div class="featured-info">
+                    <span class="featured-badge">Featured</span>
+                    <h3 class="featured-name" id="featuredName">Product Name</h3>
+                    <p class="featured-desc" id="featuredDesc">Product Description goes here...</p>
+                    <div class="featured-footer">
+                        <div class="featured-price" id="featuredPrice">$0.00</div>
+                        <div class="quantity-selector">
+                            <button class="quantity-btn minus"><span class="material-symbols-outlined" style="font-variation-settings: 'wght' 400;">remove</span></button>
+                            <span class="quantity-value">1</span>
+                            <button class="quantity-btn plus"><span class="material-symbols-outlined" style="font-variation-settings: 'wght' 400;">add</span></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LINKS SECTION -->
+        <section class="section-container" id="linksSection">
+            <h2 class="section-title">Socials & Links</h2>
+            <div class="links-list" id="linksList">
+                <!-- Links will be injected here -->
+            </div>
+        </section>
+
+        <!-- PRODUCTS SECTION -->
+        <section class="section-container" id="productsSection">
+            <h2 class="section-title">My Shop</h2>
+            <div class="products-section-grid" id="productsList">
+                <!-- Products will be injected here -->
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="shop-footer">
+            <div class="footer-nav">
+                <a href="#">Refund Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+            <a href="mailto:creator@example.com" class="contact-cta">Contact Creator</a>
+            <div class="linkflow-branding">
+                Made with LinkFlow <span class="material-symbols-outlined" style="font-size: 14px;">✶</span>
+            </div>
+        </footer>
+    </div>
+
+    <script src="shop.js"></script>
+</body>
+</html>

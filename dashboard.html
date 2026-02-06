@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkFlow | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+</head>
+<body class="dashboard-page">
+    <div class="dashboard-container">
+        <!-- SIDEBAR -->
+        <nav class="db-sidebar">
+            <div class="sidebar-logo">
+                <span class="material-symbols-outlined logo-icon">unfold_more</span>
+                LinkFlow
+            </div>
+            
+            <div class="nav-group top-nav">
+                <a href="home.html" class="nav-item"><i class="material-symbols-outlined">home</i> Home</a>
+                <a href="myshop.html" class="nav-item"><i class="material-symbols-outlined">storefront</i> My Shop</a>
+                <a href="dashboard.html" class="nav-item active"><i class="material-symbols-outlined">link</i> My links</a>
+                <a href="design.html" class="nav-item"><i class="material-symbols-outlined">palette</i> Design</a>
+                <a href="products.html" class="nav-item"><i class="material-symbols-outlined">inventory_2</i> Products</a>
+                <a href="orders.html" class="nav-item"><i class="material-symbols-outlined">local_shipping</i> Orders & Fulfillment</a>
+                <a href="payments.html" class="nav-item"><i class="material-symbols-outlined">payments</i> Payments & Payouts</a>
+                <a href="analytics.html" class="nav-item"><i class="material-symbols-outlined">monitoring</i> Analytics</a>
+            </div>
+
+            <div class="sidebar-bottom">
+                <div class="nav-group">
+                    <a href="settings.html" class="nav-item"><i class="material-symbols-outlined">settings</i> Settings</a>
+                    <a href="help.html" class="nav-item"><i class="material-symbols-outlined">help</i> Help & Support</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- MAIN CONTENT -->
+        <main class="db-main">
+            <header class="db-main-header">
+                <h1>Links</h1>
+                <div class="header-actions">
+                    <button class="btn-header-settings"><i class="material-symbols-outlined">settings</i></button>
+                </div>
+            </header>
+
+            <div class="db-profile-card">
+                <div class="image-placeholder" style="width: 80px; height: 80px; flex-shrink: 0;">
+                    <span class="material-symbols-outlined" style="font-size: 40px;">person</span>
+                </div>
+                <div class="db-profile-info">
+                    <h2 id="db-display-name">Display Name</h2>
+                    <p id="db-bio">Your bio will appear here.</p>
+                    <div class="db-profile-socials">
+                        <div id="db-profile-icons-list" style="display: flex; gap: 8px;">
+                            <!-- Icons injected here -->
+                        </div>
+                        <button class="btn-add-profile-social"><i class="material-symbols-outlined" style="font-size: 18px;">add</i></button>
+                    </div>
+                </div>
+            </div>
+
+            <button class="btn-add-link">
+                <i class="material-symbols-outlined">add</i>
+                Add Link
+            </button>
+
+            <div id="db-links-list">
+                <!-- Links will be injected here -->
+                <div class="db-link-card">
+                    <div class="link-details">
+                        <h3 id="db-link-title">Instagram</h3>
+                        <p id="db-link-url">https://instagram.com/user</p>
+                    </div>
+                    <div class="link-actions">
+                        <i class="material-symbols-outlined" style="color: #888;">edit</i>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- PREVIEW PANEL -->
+        <aside class="db-preview">
+            <div class="preview-url-bar">
+                <span id="preview-full-url">linktr.ee/username</span>
+                <i class="material-symbols-outlined" style="font-size: 18px; color: #666;">ios_share</i>
+            </div>
+
+            <div class="phone-mockup">
+                <div class="profile-img"></div>
+                <div id="mockup-name" class="display-name">Username</div>
+                <div id="mockup-bio" class="bio">Bio text here.</div>
+                
+                <div id="mockup-icons" class="icons-list">
+                    <!-- Icons will be injected here -->
+                </div>
+
+                <div id="mockup-links" style="width: 100%; display: flex; flex-direction: column; gap: 12px;">
+                    <!-- Links as buttons -->
+                    <div style="background: #222; padding: 14px; border-radius: 12px; text-align: center; font-size: 13px; font-weight: 700;">Instagram</div>
+                </div>
+
+                <button class="join-btn" style="margin-top: 40px;">Join <span id="join-name-mockup">user</span> on LinkFlow</button>
+            </div>
+        </aside>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

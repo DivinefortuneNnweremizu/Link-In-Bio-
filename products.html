@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkFlow | Products</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+</head>
+<body class="dashboard-page">
+    <div class="dashboard-container">
+        <!-- SIDEBAR -->
+        <nav class="db-sidebar">
+            <div class="sidebar-logo">
+                <span class="material-symbols-outlined logo-icon">unfold_more</span>
+                LinkFlow
+            </div>
+            
+            <div class="nav-group top-nav">
+                <a href="home.html" class="nav-item"><i class="material-symbols-outlined">home</i> Home</a>
+                <a href="myshop.html" class="nav-item"><i class="material-symbols-outlined">storefront</i> My Shop</a>
+                <a href="dashboard.html" class="nav-item"><i class="material-symbols-outlined">link</i> My links</a>
+                <a href="#" class="nav-item"><i class="material-symbols-outlined">palette</i> Design</a>
+                <a href="products.html" class="nav-item active"><i class="material-symbols-outlined">inventory_2</i> Products</a>
+                <a href="orders.html" class="nav-item"><i class="material-symbols-outlined">local_shipping</i> Orders & Fulfillment</a>
+                <a href="payments.html" class="nav-item"><i class="material-symbols-outlined">payments</i> Payments & Payouts</a>
+                <a href="analytics.html" class="nav-item"><i class="material-symbols-outlined">monitoring</i> Analytics</a>
+            </div>
+
+            <div class="sidebar-bottom">
+                <div class="nav-group">
+                    <a href="settings.html" class="nav-item"><i class="material-symbols-outlined">settings</i> Settings</a>
+                    <a href="help.html" class="nav-item"><i class="material-symbols-outlined">help</i> Help & Support</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- MAIN CONTENT -->
+        <main class="db-main">
+            <header class="db-main-header">
+                <div>
+                    <h1>Products</h1>
+                    <p style="color: #666; font-size: 14px; margin-top: 4px;">Manage your digital and physical products</p>
+                </div>
+                <button class="btn-add-product" id="addProductBtn">
+                    <i class="material-symbols-outlined">add</i>
+                    Add Product
+                </button>
+            </header>
+
+            <!-- FILTER TABS -->
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-filter="all">All</button>
+                <button class="filter-tab" data-filter="published">Published</button>
+                <button class="filter-tab" data-filter="draft">Drafts</button>
+                <button class="filter-tab" data-filter="archived">Archived</button>
+            </div>
+
+            <!-- PRODUCTS GRID -->
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be injected here -->
+            </div>
+
+            <!-- EMPTY STATE -->
+            <div class="products-empty-state" id="emptyState" style="display: none;">
+                <button class="btn-add-large" id="addLargeBtn">
+                    <i class="material-symbols-outlined">add</i>
+                    Add
+                </button>
+                <div class="empty-content-wrapper">
+                    <div class="empty-illustration">
+                        <svg width="280" height="320" viewBox="0 0 280 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Card 1 -->
+                            <g transform="rotate(-8 140 160)">
+                                <rect x="30" y="40" width="180" height="240" rx="16" fill="white" filter="url(#shadow)"/>
+                                <rect x="45" y="55" width="80" height="100" rx="8" fill="#FFC0CB"/>
+                                <text x="140" y="100" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#000">Summer Friday's</text>
+                                <text x="140" y="120" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#000">Dream Lip Oil</text>
+                                <text x="140" y="145" font-family="Inter, sans-serif" font-size="16" font-weight="800" fill="#6366F1">$26</text>
+                            </g>
+                            <!-- Card 2 -->
+                            <g transform="rotate(6 140 160)">
+                                <rect x="70" y="100" width="180" height="240" rx="16" fill="white" filter="url(#shadow)"/>
+                                <rect x="85" y="115" width="150" height="140" rx="8" fill="#E5E7EB"/>
+                                <circle cx="160" cy="170" r="25" fill="#FFC0CB"/>
+                                <text x="160" y="280" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#000" text-anchor="middle">Skin Affair</text>
+                                <text x="160" y="300" font-family="Inter, sans-serif" font-size="12" fill="#666" text-anchor="middle">Item No. 002</text>
+                                <text x="160" y="325" font-family="Inter, sans-serif" font-size="16" font-weight="800" fill="#6366F1" text-anchor="middle">$45</text>
+                            </g>
+                            <defs>
+                                <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+                                    <feDropShadow dx="0" dy="4" stdDeviation="8" flood-opacity="0.1"/>
+                                </filter>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="empty-text-content">
+                        <h2>Start by adding some products</h2>
+                        <p>Copy and paste links from anywhere.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- PREVIEW PANEL -->
+        <aside class="db-preview">
+            <div class="preview-url-bar">
+                <span id="preview-full-url">linkflow.com/user</span>
+                <i class="material-symbols-outlined" style="font-size: 18px; color: #666;">ios_share</i>
+            </div>
+
+            <div class="phone-mockup">
+                <div class="profile-img"></div>
+                <div id="mockup-name" class="display-name">Username</div>
+                <div id="mockup-bio" class="bio">Your bio appears here.</div>
+                
+                <div id="mockup-products" style="width: 100%; display: flex; flex-direction: column; gap: 12px; margin-top: 24px;">
+                    <!-- Products preview will appear here -->
+                </div>
+
+                <button class="join-btn" style="margin-top: 40px;">Join <span id="join-name-mockup">user</span> on LinkFlow</button>
+            </div>
+        </aside>
+    </div>
+
+    <!-- ADD PRODUCT MODAL -->
+    <div class="modal-overlay" id="addProductModal">
+        <div class="modal-container">
+            <div class="modal-header">
+                <h2>Add New Product</h2>
+                <button class="modal-close" id="closeProductModal">
+                    <i class="material-symbols-outlined">close</i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <form id="addProductForm">
+                    <!-- Product Type Selection -->
+                    <div class="form-group">
+                        <label class="form-label">Product Type</label>
+                        <div class="product-type-selection">
+                            <div class="product-type-option" data-type="digital">
+                                <i class="material-symbols-outlined">download</i>
+                                <span>Digital Product</span>
+                                <small>Files or access links</small>
+                            </div>
+                            <div class="product-type-option" data-type="physical">
+                                <i class="material-symbols-outlined">local_shipping</i>
+                                <span>Physical Product</span>
+                                <small>Ships to customer</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Basic Product Info -->
+                    <div class="form-group">
+                        <label class="form-label">Product Name</label>
+                        <input type="text" class="form-input" id="productName" placeholder="e.g., Premium Template Pack" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Description</label>
+                        <textarea class="form-input" id="productDescription" rows="3" placeholder="Brief description of your product"></textarea>
+                    </div>
+
+                    <!-- Thumbnail Upload -->
+                    <div class="form-group">
+                        <label class="form-label">Thumbnail Image</label>
+                        <div class="upload-area" id="thumbnailUpload">
+                            <i class="material-symbols-outlined">cloud_upload</i>
+                            <p class="upload-text">Drag and drop your thumbnail</p>
+                            <p class="upload-hint">JPEG, PNG, up to 5MB</p>
+                            <button type="button" class="upload-btn">Select File</button>
+                            <input type="file" id="thumbnailInput" accept="image/jpeg,image/png" style="display: none;">
+                        </div>
+                        <div id="thumbnailPreview" class="image-preview" style="display: none;"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Price (USD)</label>
+                        <input type="number" class="form-input" id="productPrice" placeholder="0.00" step="0.01" min="0" required>
+                    </div>
+
+                    <!-- Digital Product Fields -->
+                    <div id="digitalFields" style="display: none;">
+                        <div class="form-group">
+                            <label class="form-label">Delivery Method</label>
+                            <select class="form-select" id="deliveryMethod">
+                                <option value="file">File Upload</option>
+                                <option value="link">Access Link</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">File URL / Access Link</label>
+                            <input type="url" class="form-input" id="fileLink" placeholder="https://">
+                        </div>
+                    </div>
+
+                    <!-- Physical Product Fields -->
+                    <div id="physicalFields" style="display: none;">
+                        <div class="form-group">
+                            <label class="form-label">Product Images (Up to 10)</label>
+                            <div class="upload-counter" id="uploadCounter" style="margin-bottom: 12px; font-size: 13px; color: #666;">
+                                <span id="uploadedCount">0</span>/10 images uploaded
+                            </div>
+                            <div class="upload-area" id="productImagesUpload">
+                                <i class="material-symbols-outlined">collections</i>
+                                <p class="upload-text">Drag and drop product images</p>
+                                <p class="upload-hint">JPEG, PNG, up to 5MB each • Max 10 images</p>
+                                <button type="button" class="upload-btn">Select Files</button>
+                                <input type="file" id="productImagesInput" accept="image/jpeg,image/png" multiple style="display: none;">
+                            </div>
+                            <div id="productImagesPreview" class="images-grid" style="display: none;"></div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Inventory (Optional)</label>
+                            <input type="number" class="form-input" id="inventory" placeholder="Leave blank for unlimited" min="0">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Shipping Price (USD)</label>
+                            <input type="number" class="form-input" id="shippingPrice" placeholder="0.00" step="0.01" min="0">
+                        </div>
+                    </div>
+
+                    <!-- Product Visibility -->
+                    <div class="form-group">
+                        <label class="form-label">Status</label>
+                        <select class="form-select" id="productStatus">
+                            <option value="draft">Draft</option>
+                            <option value="published">Published</option>
+                        </select>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-modal btn-cancel" id="cancelProductBtn">Cancel</button>
+                <button class="btn-modal btn-submit" id="submitProductBtn">Add Product</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="products.js"></script>
+</body>
+</html>
