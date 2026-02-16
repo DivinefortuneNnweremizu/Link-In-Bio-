@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Log In to LinkFlow</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Left Side: Form Section -->
+      <div class="left-panel">
+        <header>
+          <div class="logo">LinkFlow<span class="logo-icon">✶</span></div>
+        </header>
+
+        <main>
+          <h1>Welcome back</h1>
+          <p class="subtitle">Log in to your account</p>
+
+          <form id="login-form" onsubmit="return false;">
+            <div class="input-group">
+              <input
+                type="email"
+                id="login-email"
+                name="email"
+                placeholder=" "
+                required
+                autocomplete="email"
+              />
+              <label for="login-email">Email</label>
+            </div>
+
+            <div class="forgot-password">
+              <a href="forgot-username.html" class="forgot-link">Forgot username?</a>
+            </div>
+
+            <button type="submit" id="login-btn" disabled>Log In</button>
+          </form>
+
+          <div class="divider">OR</div>
+
+          <div class="social-buttons">
+            <button class="social-btn google">
+              <img
+                src="https://www.svgrepo.com/show/475656/google-color.svg"
+                alt="Google"
+                width="20"
+              />
+              Continue with Google
+            </button>
+            <button class="social-btn apple">
+              <img
+                src="https://www.svgrepo.com/show/511330/apple-173.svg"
+                alt="Apple"
+                width="20"
+              />
+              Continue with Apple
+            </button>
+          </div>
+
+          <div class="login-link">
+            Don't have an account? <a href="index.html">Sign up</a>
+          </div>
+        </main>
+      </div>
+
+      <!-- Right Side: Hero Image -->
+      <div class="right-panel">
+        <div class="hero-image-container">
+          <!-- Background image will be set via CSS or an img tag here -->
+        </div>
+      </div>
+    </div>
+
+    <script src="login.js"></script>
+  </body>
+</html>

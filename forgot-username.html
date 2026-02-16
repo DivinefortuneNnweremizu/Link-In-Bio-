@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forgot Username - LinkFlow</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="centered-layout">
+    <div class="forgot-username-page">
+      <div class="forgot-username-container">
+        <h1>Forgot username?</h1>
+        <p class="forgot-subtitle">
+          Enter the email address you used to create your account and we'll send you an email with your username(s).
+        </p>
+
+        <form id="forgot-username-form" onsubmit="return false;">
+          <div class="input-group">
+            <input
+              type="email"
+              id="forgot-email"
+              name="email"
+              placeholder=" "
+              required
+              autocomplete="email"
+            />
+            <label for="forgot-email">Email</label>
+          </div>
+
+          <button type="submit" id="send-email-btn" disabled>Send Email</button>
+        </form>
+
+        <div class="back-to-login">
+          <a href="login.html">Back to log in</a>
+        </div>
+
+        <p class="recaptcha-notice">
+          This site is protected by reCAPTCHA and the Google
+          <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a> and
+          <a href="https://policies.google.com/terms" target="_blank">Terms of Service</a> apply.
+        </p>
+      </div>
+    </div>
+
+    <script src="forgot-username.js"></script>
+  </body>
+</html>
